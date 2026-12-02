@@ -2,13 +2,14 @@ import { useCallback, useEffect, useState, type JSX } from "react"
 import styles from "./app.module.css"
 import { BottomBar } from "./bottom-bar"
 import { FilterView } from "./filter-view"
-import { DEFAULT_FILTER, filterLabel, matchesFilter, type Filter } from "./filters"
+import { yearOptions } from "./filters"
 import { nextSnippet } from "./pick"
 import { Quote } from "./quote"
 import { SNIPPETS, type Snippet } from "./snippet"
 import { localStore } from "./storage"
 
 const seenStore = localStore<number>("seen")
+const YEAR_OPTIONS = yearOptions(SNIPPETS)
 
 type View = {
   readonly snippet: Snippet | undefined
@@ -16,22 +17,21 @@ type View = {
 }
 
 export function App(): JSX.Element {
-  const [filter, setFilter] = useState<Filter>(DEFAULT_FILTER)
+  const [year, setYear] = useState(YEAR_OPTIONS[0]?.year)
   const [filterOpen, setFilterOpen] = useState(false)
   const [view, setView] = useState<View>({ snippet: undefined, sequence: 0 })
 
   const showNext = useCallback((): void => {
-    const now = Date.now()
-    const pool = SNIPPETS.filter((candidate) => matchesFilter(candidate, filter, now))
-    void nextSnippet(pool, seenStore, now, Math.random).then((snippet) =>
+    const pool = SNIPPETS.filter((candidate) => candidate.year === year)
+    void nextSnippet(pool, seenStore, Date.now(), Math.random).then((snippet) =>
       setView((current) => ({ snippet, sequence: current.sequence + 1 })),
     )
-  }, [filter])
+  }, [year])
 
   useEffect(showNext, [showNext])
 
-  function pickFilter(picked: Filter): void {
-    setFilter(picked)
+  function pickYear(picked: string): void {
+    setYear(picked)
     setFilterOpen(false)
   }
 
@@ -48,11 +48,11 @@ export function App(): JSX.Element {
           onClick={() => setFilterOpen((open) => !open)}
         >
           {filterOpen ? "Close" : "Filter"}
-          <span className={styles.filterSuffix}> · {filterLabel(filter)}</span>
+          <span className={styles.filterSuffix}> · {year}</span>
         </button>
       </header>
       {filterOpen ? (
-        <FilterView selected={filter} onPick={pickFilter} />
+        <FilterView options={YEAR_OPTIONS} selected={year} onPick={pickYear} />
       ) : snippet ? (
         <>
           <Quote key={sequence} snippet={snippet} onExhausted={showNext} />

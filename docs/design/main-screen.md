@@ -19,7 +19,7 @@ The page scrolls as a whole. The quote runs as long as it needs to, and both bar
 ### Top bar (sticky, top: 0)
 - Padding 22px 0 14px; horizontal page padding 22px; `border-bottom: 1px solid #1b1916`; baseline-aligned row, `justify-content: space-between`.
 - Left: app name "Chronicles", Newsreader italic 24px, ink.
-- Right: button `Filter · Recent`. "Filter" is Newsreader 15px in oxblood. "· Recent" is small caps, letter-spacing .06em, muted. Use `white-space: nowrap`. The label reads "Close" while the filter view is open, and the suffix shows the active filter.
+- Right: button `Filter · 2026`. "Filter" is Newsreader 15px in oxblood. "· 2026" is small caps, letter-spacing .06em, muted. Use `white-space: nowrap`. The label reads "Close" while the filter view is open, and the suffix shows the active filter.
 
 ### Quote
 - Padding 28px 0 32px.
@@ -40,9 +40,7 @@ The page scrolls as a whole. The quote runs as long as it needs to, and both bar
 Tapping Filter replaces the quote and bottom bar (the top bar stays) with a vertically centred column:
 - Label "Contents": Newsreader small caps 13px, letter-spacing .1em, muted, margin-bottom 10px.
 - Rows (button, padding 12px 0, Newsreader): label at 24px ink, then a flexible dotted leader (`border-bottom: 1px dotted #b3ab9c`, nudged up 5px), then the description in italic 14px `#6a6458`, then ● in oxblood if the row is selected.
-  - Recent: past 3 months
-  - Past year: past 12 months
-  - Older: before last year
+  - One row per year the clippings were logged, newest first: the year, then "N clippings"
   - Favourites: "Coming soon", disabled at 40% opacity until saving ships
 - Picking a row sets the filter, closes the view, and shows a random snippet from the filtered pool.
 

@@ -1,28 +1,29 @@
 import type { JSX } from "react"
 import styles from "./filter-view.module.css"
-import { FILTERS, type Filter } from "./filters"
+import type { YearOption } from "./filters"
 
 type Props = {
-  readonly selected: Filter
-  readonly onPick: (filter: Filter) => void
+  readonly options: readonly YearOption[]
+  readonly selected: string | undefined
+  readonly onPick: (year: string) => void
 }
 
-export function FilterView({ selected, onPick }: Props): JSX.Element {
+export function FilterView({ options, selected, onPick }: Props): JSX.Element {
   return (
     <nav className={styles.view} aria-label="Contents">
       <p className={styles.label}>Contents</p>
-      {FILTERS.map((option) => (
+      {options.map(({ year, count }) => (
         <button
-          key={option.id}
+          key={year}
           type="button"
           className={styles.row}
-          aria-pressed={option.id === selected}
-          onClick={() => onPick(option.id)}
+          aria-pressed={year === selected}
+          onClick={() => onPick(year)}
         >
-          <span className={styles.name}>{option.label}</span>
+          <span className={styles.name}>{year}</span>
           <span className={styles.leader} />
-          <span className={styles.description}>{option.description}</span>
-          {option.id === selected && <span className={styles.marker}>●</span>}
+          <span className={styles.description}>{count} clippings</span>
+          {year === selected && <span className={styles.marker}>●</span>}
         </button>
       ))}
       <button type="button" className={styles.row} disabled>

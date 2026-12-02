@@ -1,31 +1,35 @@
 import { describe, expect, it } from "vitest"
-import { matchesFilter, type Filter } from "./filters"
+import { yearOptions } from "./filters"
 import type { Snippet } from "./snippet"
 
-const now = Date.UTC(2026, 9, 21)
-
-const snippetDated = (date: string | null): Snippet => ({
-  id: date ?? "undated",
+const snippetLogged = (year: string | null, id: string): Snippet => ({
+  id,
   title: "t",
   type: "Excerpt",
-  year: null,
+  year,
   publication: null,
   source: null,
-  date,
+  date: null,
   tags: [],
   text: "body",
 })
 
-describe("matchesFilter", () => {
-  it.each<[string | null, readonly Filter[]]>([
-    ["2026-10-20", ["recent", "past-year"]],
-    ["2026-07-21", ["recent", "past-year"]],
-    ["2026-07-20", ["past-year"]],
-    ["2025-10-21", ["past-year"]],
-    ["2025-10-20", ["older"]],
-    [null, ["older"]],
-  ])("%s matches %j", (date, expected) => {
-    const filters: readonly Filter[] = ["recent", "past-year", "older"]
-    expect(filters.filter((filter) => matchesFilter(snippetDated(date), filter, now))).toEqual(expected)
+describe("yearOptions", () => {
+  it("counts snippets per year, newest year first", () => {
+    const snippets = [
+      snippetLogged("2024", "a"),
+      snippetLogged("2026", "b"),
+      snippetLogged("2025", "c"),
+      snippetLogged("2026", "d"),
+    ]
+    expect(yearOptions(snippets)).toEqual([
+      { year: "2026", count: 2 },
+      { year: "2025", count: 1 },
+      { year: "2024", count: 1 },
+    ])
+  })
+
+  it("leaves out snippets with no year", () => {
+    expect(yearOptions([snippetLogged(null, "a")])).toEqual([])
   })
 })
