@@ -1,7 +1,21 @@
 {
-  "exportedAt": "2026-10-21T13:33:58.665Z",
-  "count": 289,
+  "exportedAt": "2026-12-02T14:59:13.103Z",
+  "count": 311,
   "snippets": [
+    {
+      "id": "42afa31f4b3a8171ad35d13b438eb5ca",
+      "title": "\"The same spark: the breakdown of the social contract\"",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": "The Guardian",
+      "source": "https://www.theguardian.com/world/2026/oct/21/will-europe-protests-lead-to-real-political-change",
+      "date": "2026-10-21",
+      "tags": [
+        "Politics & democracy",
+        "Economics"
+      ],
+      "text": "\"This mismatch between political demands and economic reality is likely to remain and grow over time, which suggests further discontent and protests are likely over the medium term,\" he said.\n\n\"The reasons are different, but they share the same spark: the breakdown of the social contract,\" she told the Italian newspaper Corriere della Sera. \"Young French people are protesting for education, young Spanish people for housing, but in Europe, the idea that economies generate wellbeing and social equality has been shattered.\"\n\n\"They must protect peaceful demonstrators, hold those responsible for criminal acts accountable, and address the underlying pressures, from housing costs and insecure work to strained public services and an uncertain technological future,\" he said.\n\n\"Europe's democratic institutions will be judged not by how forcefully they condemn disorder, but by whether they can turn generational anger into tangible political change.\""
+    },
     {
       "id": "3d8fa31f4b3a819da2b7f1fc761f9de9",
       "title": "Capture the European project, don't destroy it",
@@ -1572,6 +1586,21 @@
       "text": "Most organizations cannot ship the most basic applications imaginable with any consistency, and you're out here saying that the best way to remain competitive is to roll out experimental technology that is an order of magnitude more sophisticated than anything else your I.T department runs, which you have no experience hiring for, when the organization has never used a GPU for anything other than junior engineers playing video games with their camera off during standup.\n\nHow about you remain competitive by fixing your shit? I've met a lead data scientist with access to hundreds of thousands of sensitive customer records who is allowed to keep their password in a text file on their desktop, and you're worried that customers are best served by using AI to improve security through some mechanism that you haven't even come up with yet?"
     },
     {
+      "id": "42afa31f4b3a81cb927aee89d78a7847",
+      "title": "\"How do you know what you would have done?\"",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "History",
+        "Politics & democracy",
+        "Language & ideas"
+      ],
+      "text": "Bernhard Fulda, a professor of modern history at Cambridge, sometimes asks prospective students if they would have joined the resistance in Nazi Germany. He is sceptical of those who say yes. \"I have a problem with that kind of moral grandstanding,\" he says. \"If you haven't lived under a dictatorship, how do you know what you would have done?\"\n\nResistance could be subtle and still effective. \"One mistake people make,\" says Kochanski, \"is that they see resistance as meaning armed resistance. I see it in its broadest sense, which is really anything to harass or hamper the enemy.\"\n\nOne of the most extraordinary acts of non-violent resistance took place in the Netherlands, where a group of artists calling themselves Persoonsbewijzencentrale, or Identity Card Centre, painstakingly forged the compulsory IDs the Germans had introduced to track the population. Initially intended to help out fellow artists, the plan grew until the group had forged 80,000 documents and ration cards for people in hiding. Eventually it was exposed and most of its members executed.\n\n\"In the 1980s,\" says historian Fulda, \"the moral righteousness that is required to say, 'You guys would have supported the fascists and I wouldn't' came much more easily to people. But in the contemporary context, shaped by the climate crisis, finger-pointing is much harder because we know our own lifestyle choices contribute to the problem. Many people try to be eco-friendly but still fly with easyJet. Perhaps collaboration is no longer such a useful concept when everyone is complicit.\""
+    },
+    {
       "id": "3dafa31f4b3a81b2b01ff892404e6f3f",
       "title": "\"How will making people sicker and poorer get them into jobs?\"",
       "type": "Excerpt",
@@ -1641,6 +1670,20 @@
         "Media"
       ],
       "text": "Peterson continued: \"You could make the case that that stable, committed monogamy, heterosexual child-centred monogamy is the kind of long-term commitment to community, to sacrifice and to future that's the fundamental unit of civilised, organised, civilised society. And so I'm curious what you think about that?\"\n\nFarage said, with some wry self-awareness, \"Well, I may not necessarily be the best advocate for monogamous heterosexuality or stable marriage, having been divorced twice.\""
+    },
+    {
+      "id": "42afa31f4b3a81a2a2caed6dee43b69c",
+      "title": "\"It was a private thing, to be alive\"",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Culture & art",
+        "Language & ideas"
+      ],
+      "text": "Strout's tenderness towards human frailty is immense. Artie concludes that \"to say anything real was to say things that nobody wanted to know\". Once he learns what Evie has withheld, he realises not only that he does not know his wife, but that he \"had somehow missed this fact about every single person: that they held within themselves a vast, unknowable universe\". Our irreducible loneliness is summed up near the end of this lucidly bleak novel in a single sentence: \"It was a private thing, to be alive.\" Private and, ultimately, unsayable."
     },
     {
       "id": "3dafa31f4b3a81e4baa4ec9fa27841e2",
@@ -1856,6 +1899,20 @@
       "text": "If Adam Dorr is correct, robots and artificial intelligence will dominate the global economy within a generation and put virtually the entire human race out of a job. The social scientist doubles up as a futurist and has a stark vision of the scale, speed and unstoppability of a technological transformation that he says will replace virtually all human labour within 20 years.\n\nDorr heads a team of researchers who have studied patterns of technological change over millennia and concluded that the current wave will not just convulse but obliterate the labour market by 2045. What cars did to horses and carts, and electricity to gas lamps, and digital cameras to Kodak, are templates for the coming shock, he says. \"Technology has a new target in its crosshairs – and that's us. That's our labour.\"\n\nWhatever you do in whatever sector, within a generation machines will be able to perform the same task just as well, if not better, and for a fraction of the cost, says Dorr. \"Costs are improving consistently, capabilities are improving consistently. We've seen that pattern before. If I can get the same thing or better for the same or lower cost, switching is a no-brainer. We're the horses, we're the film cameras.\""
     },
     {
+      "id": "42afa31f4b3a8166a32cd211a834996b",
+      "title": "\"When the seagulls follow the trawler\"",
+      "type": "Quote",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Sport",
+        "Language & ideas"
+      ],
+      "text": "When the seagulls follow the trawler it is because they think sardines will be thrown into the sea."
+    },
+    {
       "id": "3dcfa31f4b3a81f796d8f4ed528995a6",
       "title": "\"Yesterday, we hope. Tomorrow, we hurt. Today, we play.\"",
       "type": "Excerpt",
@@ -1927,6 +1984,20 @@
         "Health & body"
       ],
       "text": "Almost one in 10 people living on the streets was aged 25 or under – including 13 children.\n\nIn total, 11,993 people were seen rough sleeping by outreach workers – a 19% increase on the previous year and 58% higher than 10 years ago.\n\nThe figures were described as deeply shameful by the homelessness charity Crisis and come after the Conservative government failed to ban no-fault evictions before the end of the last parliament despite promising to do so in 2019."
+    },
+    {
+      "id": "42afa31f4b3a81829904fbaeae58e117",
+      "title": "20% légitime, 57% nécessaire",
+      "type": "Note",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "France",
+        "Politics & democracy"
+      ],
+      "text": "Seulement 20% des Français pensent que la violence est \"légitime\", mais 57% pensent que des formes d'action violente sont \"nécessaires pour se faire entendre\"."
     },
     {
       "id": "3d8fa31f4b3a81fa8df3e938d41c29d3",
@@ -2084,6 +2155,21 @@
       "text": "Fear nothing. You're a ghost driving a meat-coated skeleton made from stardust, riding a rock, hurtling through space."
     },
     {
+      "id": "42afa31f4b3a81c1adadd4eefc6e2b7a",
+      "title": "A post-everything summer",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Culture & art",
+        "Media",
+        "Language & ideas"
+      ],
+      "text": "'It's fitting that this book has arrived in this post-pandemic, post-neoliberal, post-Brexit, post-everything summer, a time of pernicious prediction markets, AI gumming up the works, TikTokers memorialising sodium streetlights, looksmaxxers, floods, failing infrastructure, Ukrainian fields glittering with drifts of fibre-optic cable and a cage-fighting arena being built on the White House lawn. I don't think I'll read a better book this year, perhaps decade. The world is falling apart and The End of Everything properly fucks one up.'"
+    },
+    {
       "id": "3d8fa31f4b3a812ebd8cc367fd3df69d",
       "title": "A potted history of American folk, Guthrie to new weird Americana",
       "type": "Quote",
@@ -2197,6 +2283,20 @@
         "Work & craft"
       ],
       "text": "You'd get a vague sense of other people reading live on the page. Perhaps this would feel a bit gimmicky and distracting. Or maybe we'd feel a little companionship. Perhaps a little thrill that someone else is reading the same words as us."
+    },
+    {
+      "id": "42afa31f4b3a81e0b26ee4a213f4ad39",
+      "title": "An economy monomaniacally focused on cheap stuff",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Economics",
+        "Politics & democracy"
+      ],
+      "text": "The country's guiding principle, from the Thatcher years to the Blair ones and all the way through to Starmer, has mostly been to try to optimise economic policy to make stuff as cheap as possible. Some other countries – most notably China and Germany – have prioritised manufacturers and exporters. In Britain, the government's focus has long been the consumer – its goal has been to try to reduce costs for households. So utilities were privatised and bills regulated; an entire market was built around encouraging consumers to switch. While other countries deployed industrial strategy to protect national champions and favour particular sectors, Britain's approach has been monomaniacally focused on consumer prices.\n\n… Andy Burnham tells us he intends to reindustrialise the UK. Then, sometimes in the same paragraph, he describes his regime as a cost-of-living government. Well, which is it to be? The net result of making more stuff domestically rather than buying it in cheaply from overseas will be to push up prices. He will have to choose one route or the other. It is hardly the only such dilemma. Does Britain lean towards Europe or America? Do we align economically with China, and favour cheap stuff over national security?\n\n… Might it be that, all of a sudden, stockpiles of everything from diesel to food – \"iron rations\" as Keynes might have called them – are relevant all over again? Perhaps it is time to reconsider an economic model that precipitated the hollowing out of the country's industrial heartlands, all in the pursuit of cheaper stuff."
     },
     {
       "id": "3dafa31f4b3a81eba541f5538c0006e6",
@@ -2390,6 +2490,20 @@
       "text": "More cars were produced in Chongqing last year than in France and England combined. One in three laptops and one in 10 motorbikes sold worldwide are made here.\n\nFrom the warm golden hues of Hongya Cave to the neon kaleidoscope of Liberation Monument, Chongqing's light displays are not just visual feasts – they are a fusion of cutting-edge technology and artistry. Chongqing Shanshuicheng Corporation employs distributed intelligent control systems and IoT technology to synchronize over 200 buildings and four cross-river bridges, creating the world's largest coordinated LED landscape."
     },
     {
+      "id": "42afa31f4b3a8106ab9fc3b14222ac7a",
+      "title": "Cinema as Rorschach test",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Culture & art",
+        "Language & ideas"
+      ],
+      "text": "Fjord is cinema as Rorschach test. How the bruise on Elia's back came about is never fully explained. Whether you are more outraged by the Norwegian state's dogmatic liberalism or by the Romanians' disciplinarian ways is designed to tell you more about yourself than the characters on screen. \"We watch too many stories that are there just to confirm to you that you are on the right side of things,\" Mungiu says. \"In the last 10, 20 years we started making a lot of films in which everything is clear and the author takes you by the hand and tells you what you need to believe: they are the good guys, they are the bad guys.\""
+    },
+    {
       "id": "3dafa31f4b3a8113b619f0dd22fc6b55",
       "title": "Cinq mille ans de civilisation et 600 millions de caméras",
       "type": "Note",
@@ -2522,6 +2636,21 @@
       "text": "It sounds fine in theory. But Doge, mostly consisting of young male software engineers fuelled by pizza and Red Bull, has been a disaster. It fired the people who oversee the nuclear weapons stockpile then hastily tried to rehire them, only to find they were hard to contact because they could not access their work email accounts. It claimed to have saved $8bn on a terminated contract that was actually worth only $8m. Musk falsely stated that the US spent $50m on condoms for Gazans. And it emerged this week Doge quietly deleted the top five items from its public ledger of alleged savings after they turned out to be nothing of the sort."
     },
     {
+      "id": "42afa31f4b3a81cbabc7c8e0fdffdf25",
+      "title": "End times fascism, and the joyous love of here",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Politics & democracy",
+        "Climate & nature",
+        "Economics"
+      ],
+      "text": "On one side are those of us who have no escape plan, no bunker in the sky or underground, and who therefore are committed to staying right here, in the complexity of our earthbound reality, with one another. We know we need to do what is necessary to make \"here\" – this planet and all of its ecologies and communities – safer for the multitude of beings who rely upon them, fully aware this is our one and only home.\n\nOn the other are those with rapturous plans to shield themselves and their families from the political and ecological fires burning our planet, whether those plans take the form of heavenly ascension, earthly bunkers and fortressed nations, or fantasies of colonizing space and merging with machines. Instead of improving conditions for actual people on Earth (or even pulling back from pouring fuel on the fires), end times fascists are plotting their escape, indifferent and oblivious to all that's worth saving.\n\n… The venerable novelist Joyce Carol Oates highlighted these apparent limits in the fall of 2025 when she roasted him ruthlessly on his own platform, X. \"So curious,\" she wrote, \"that such a wealthy man never posts anything that indicates that he enjoys or is even aware of what virtually everyone appreciates – scenes from nature, pet dog or cat, praise for a movie, music, a book (but doubt that he reads); pride in a friend's or relative's accomplishment; condolences for someone who has died; pleasure in sports, acclaim for a favorite team; references to history. In fact he seems totally uneducated, uncultured. The poorest persons on Twitter [X] may have access to more beauty & meaning in life than the 'most wealthy person in the world.'\"\n\n… In short, we are up against an ideology that has given up not only on the premise and promise of liberal democracy but on the livability of our shared world – on its beauty, on its people, on our children, on other species. There is something treasonous in this. Treasonous not to an abstraction like a flag or a nation, for we are not nationalists. But treasonous to the unspoken pact made with the web of life that sustains us.\n\n… The threats of defection only underscored the mutually reinforcing nature of the two core themes of Mamdani's campaign – the joyous love of here, even if here is kind of a wreck, and the concrete plans for repair and improvement. Because the more devoted you are to a place, the easier it is to put in the resources and energy required to improve it. It's a politics based not on wanting to escape this earthly realm, whether our cities or our animate bodies, but on a deep desire to stay, and to protect all that is irreplaceable, human and alive.\n\n… The logics that must be abandoned should be clear by now. Unlimited violence. Unconstrained exploitation. Insatiable wealth. Unchecked dominance. Those are the drives that make coexistence impossible. Looking forward, two paths beckon. We can abandon and betray this world, or we can break with capitalism and build new economic and political systems that honor life and prioritize care and repair."
+    },
+    {
       "id": "400fa31f4b3a819386c8c81c017beae4",
       "title": "End times fascists, and the love of here",
       "type": "Excerpt",
@@ -2576,6 +2705,19 @@
         "France"
       ],
       "text": "Festival de Cannes\n\nRenoir\n\nRomeria\n\nSirât\n\nLa petite dernière\n\nNouvelle vague\n\nO Agente Secreto\n\nSound of falling\n\nDeux procureurs\n\nUn simple accident"
+    },
+    {
+      "id": "42afa31f4b3a817298bfe9029e7774a6",
+      "title": "Financial repression, and inflation as a hidden tax",
+      "type": "Note",
+      "year": "2026",
+      "publication": "Google Gemini",
+      "source": null,
+      "date": null,
+      "tags": [
+        "Economics"
+      ],
+      "text": "By purchasing massive amounts of government debt, the central bank keeps bond yields (interest rates) artificially low. This makes it affordable for the government to continue issuing debt and servicing existing obligations without running out of buyers.\n\nBy keeping interest rates below the rate of inflation — a strategy known as financial repression — the real value of the debt diminishes over time.\n\nInflation as a hidden tax: Inflation reduces the purchasing power of the currency. However, government debt is fixed in nominal terms. If inflation runs high, the government repays its debt in money that is worth less than when it was originally borrowed.\n\nEroding the debt-to-GDP ratio: If nominal GDP rises rapidly due to inflation, the government's tax revenues (collected on inflated wages and consumer prices) grow in nominal terms, while the nominal debt stays roughly constant, lowering the debt-to-GDP ratio.\n\nWhile this strategy allows governments to avoid explicit default or politically unpopular spending cuts and tax hikes, it shifts the financial burden onto the public.\n\n(from Google Gemini)"
     },
     {
       "id": "400fa31f4b3a81a3bcb9c937ec8ac270",
@@ -2735,6 +2877,21 @@
       "text": "Salut tige verdoyante poussée au grand vent de l'appel des saints.\n\nLorsque vint le temps de ta floraison, ce fut salutation en tes rameaux,\n\nla chaleur du soleil se déversait en toi comme un baume de senteurs.\n\nCar tu faisais fleurir une fleur de beauté qui redonnait leur parfum à tous les arômes évanouis !\n\nEt ils furent tous d'éclat et de fraîcheur !\n\nLe ciel répandit sur l'herbe sa rosée, la terre entière se réjouit,\n\ncar ses entrailles produisaient le blé, et les oiseaux du ciel en elle avaient leur nids.\n\n— Hildegarde von Bingen"
     },
     {
+      "id": "42afa31f4b3a8122890fc01ed7101be3",
+      "title": "History moves in a spiral: \"Why wouldn't it look like us?\"",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Politics & democracy",
+        "History",
+        "Media"
+      ],
+      "text": "What happened in Europe's colonial outposts, in other words, was the rehearsal. Skulls from the camps in Namibia were shipped to Berlin for German race scientists to measure, while Nazi lawyers studied US race law before drafting their own.\n\nKlein's second argument is that history does not repeat itself. It moves in a spiral rather than a loop. Each turn looks familiar, but you arrive somewhere new. The fascism of last century matched the economic methods of the time — killing on an industrial scale. Our world, in contrast, is atomised and monetised, with influencers instead of generals and algorithms where there used to be production lines. If you're looking for a rerun of the 1930s, you will never find it. \"Why wouldn't it look like us?\" Klein told me. \"It comes from us.\"\n\nI still wouldn't call a Tory a fascist, but a word saved purely for fascism that existed in the 1930s is redundant. We won't see it like that again, but that doesn't mean we won't see fascism ever again."
+    },
+    {
       "id": "3d8fa31f4b3a81e69d2ed77c8a5f8303",
       "title": "Idea: drag-and-drop yoga routine builder",
       "type": "Note",
@@ -2805,6 +2962,21 @@
         "Media"
       ],
       "text": "\"What Glazer's saying is so, is so simple,\" maintained Kushner. \"He's saying Jewishness, Jewish identity, Jewish history, the history of the Holocaust, the history of Jewish suffering must not be used in a campaign as an excuse for a project of dehumanizing or slaughtering other people. This is a misappropriation of what it means to be a Jew, what the Holocaust meant, and he rejects that.\"\n\nHe continued, \"Who doesn't agree with that? What kind of person thinks that what's going on now in Gaza is acceptable? If you find yourself saying out loud and in public, 'It's fine with me, what they're doing,' because you feel that your only choice as a Jew is to defend everything Israel does, shame on you.\""
+    },
+    {
+      "id": "42afa31f4b3a81649ec1d5d933751e3b",
+      "title": "Le gouvernement, les lycéens et les « proxys »",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "France",
+        "Politics & democracy",
+        "Media"
+      ],
+      "text": "De son côté, le gouvernement a nié la validité même de l'expression lycéenne, résumant d'emblée la mobilisation à une affaire sécuritaire, de « violence urbaine » et de manœuvre politique – LFI se serait appuyée sur des « proxys », terme normalement réservé à la guerre pour désigner les forces locales d'un belligérant. Le premier ministre, Sébastien Lecornu, privilégie donc, sur fond d'une campagne présidentielle plus polarisée que jamais, la ligne qui consiste à réduire LFI à sa dimension extrémiste et révolutionnaire. Au passage, il efface son ministre de l'éducation, Edouard Geffray, un honnête technicien dont la « plateforme de concertation lycéenne » se voit démonétisée aussitôt annoncée."
     },
     {
       "id": "3dcfa31f4b3a816f8665f3ea83fe3ca6",
@@ -3152,6 +3324,34 @@
       "text": "Pfas – short for per- and polyfluoroalkyl substances – refer to thousands of chemicals valued for their non-stick, indestructible properties. They're used in everything from cooking pans to waterproof jackets, food packaging, firefighting foams and electronics. They don't break down naturally and can persist in the environment for centuries. Today, they are found in the blood of nearly every person on Earth.\n\nLong-term adverse health effects are possible for people with levels above 6.9mcg/l of blood, according to the European Food Safety Authority. \"The state is there to protect us,\" says Wollenschneider. \"If people had been warned by the authorities, we could have protected ourselves, instead of continuing to drink water.\"\n\nAs well as posing risks to human health, Pfas in a water supply threaten entire ecosystems. This is because chemicals build up in the tissues of aquatic organisms in a similar way to humans."
     },
     {
+      "id": "42afa31f4b3a811a9155da2e1312254c",
+      "title": "Police violence in France, and Article L435-1",
+      "type": "Note",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "France",
+        "Politics & democracy"
+      ],
+      "text": "Police violence in France\n\nFrance: ~3.8 deaths per 10 million citizens annually.\n\nNorthern & Western Europe:\n\nVictims of lethal police force or severe physical altercations in France are disproportionately working-class, young men, and individuals from racial minorities or immigrant backgrounds.\n\nPre Macron: ~10 to 15 fatal interventions per year.\nPost Macron: ~25 to 40 fatal interventions per year.\n\nPassed at the end of François Hollande's presidency in February 2017 and actively operationalised throughout Macron's terms, Article L435-1 aligned police rules for using firearms more closely with military parameters. It allowed officers to shoot at moving vehicles if the occupants disobey orders and pose a perceived threat.\n\nPolice shootings against moving vehicles increased roughly fivefold in the years immediately following the enactment of the law."
+    },
+    {
+      "id": "42afa31f4b3a811c8865fad9336cf53a",
+      "title": "Police violence in France, before and after Macron",
+      "type": "Note",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "France",
+        "Politics & democracy"
+      ],
+      "text": "Police violence in France\n\nFrance: ~3.8 deaths per 10 million citizens annually\n\nNorthern & Western Europe:\n\nVictims of lethal police force or severe physical altercations in France are disproportionately working-class, young men, and individuals from racial minorities or immigrant backgrounds.\n\nPre Macron: ~10 to 15 fatal interventions per year.\nPost Macron: ~25 to 40 fatal interventions per year.\n\nPassed at the end of François Hollande's presidency in February 2017 and actively operationalised throughout Macron's terms, Article L435-1 aligned police rules for using firearms more closely with military parameters. It allowed officers to shoot at moving vehicles if the occupants disobey orders and pose a perceived threat.\n\nPolice shootings against moving vehicles increased roughly fivefold in the years immediately following the enactment of the law."
+    },
+    {
       "id": "400fa31f4b3a815da16af86a57f788c1",
       "title": "Police violence in France: 3.8 deaths per 10 million",
       "type": "Note",
@@ -3250,6 +3450,20 @@
       "text": "But for me, there’s a connection with the riots in France, where school students are campaigning against the poor condition of their schools by trying to burn them down. There is plenty in the Green worldview – for instance, making “Zionism is racism” its policy as retribution for Gaza – which seems, from the outside, purely destructive. As in France, however, this misses a point. At least one generation, possibly two, have had their future hopes ripped away from them by economic decline, technological transformation and duff politics. Whether it’s in radical Brighton or on the streets of Bordeaux, they are expressing righteous despair. Gaza, gender or racial identity politics are arguments about themselves, but also more general attacks on the shape of the late capitalist world. Destruction is the point."
     },
     {
+      "id": "42afa31f4b3a81c78479f8f1b1528098",
+      "title": "Righteous despair, and destruction as the point",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Politics & democracy",
+        "France"
+      ],
+      "text": "But for me, there's a connection with the riots in France, where school students are campaigning against the poor condition of their schools by trying to burn them down. There is plenty in the Green worldview – for instance, making \"Zionism is racism\" its policy as retribution for Gaza – which seems, from the outside, purely destructive. As in France, however, this misses a point. At least one generation, possibly two, have had their future hopes ripped away from them by economic decline, technological transformation and duff politics. Whether it's in radical Brighton or on the streets of Bordeaux, they are expressing righteous despair. Gaza, gender or racial identity politics are arguments about themselves, but also more general attacks on the shape of the late capitalist world. Destruction is the point."
+    },
+    {
       "id": "3dafa31f4b3a81fab622d63143dd6557",
       "title": "Sandel on the two mistakes in the AI abundance promise",
       "type": "Excerpt",
@@ -3294,6 +3508,20 @@
       "text": "Any discussion on the most important issues of the day, like the war in Ukraine, appeared to have been kept off the schedule. Just speaker after speaker congratulating themselves on saying the unsayable, apparently unaware that no one was stopping them saying anything. If you want to understand the importance of free speech, ask Alexei Navalny. Except you can't.\n\nBut even all the endless complaints about political correctness came with a heavily sanitised air. No one was allowed to raise a voice of disagreement. Just endless self-congratulation. There weren't many female speakers anyway, but those who were invited seemed happy to accept their role in the new world order was simply to produce more children. A man got a standing ovation for fathering 10 children. And how did Dougie Murray, a gay man, feel about Jordan Peterson describing homosexuality as a deviation?"
     },
     {
+      "id": "42afa31f4b3a8114b7f1f26261637fb3",
+      "title": "Schneier: prioritise security and safety",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": "IBM Think",
+      "source": null,
+      "date": null,
+      "tags": [
+        "Tech & AI",
+        "Work & craft"
+      ],
+      "text": "\"If we are assuming some sort of world government that collectively slows AI development across the board, then the best thing they could do from a societal perspective is to prioritize security and safety,\" Schneier told IBM Think in an interview. He added that companies should pursue multiple safeguards rather than focus on a single approach, such as evaluations, access controls, monitoring and red teaming. As McGinnis sees it, defenders do not need to wait for the broader debate to be settled. \"Companies should use the current models to bolster their defenses,\" he said."
+    },
+    {
       "id": "400fa31f4b3a81b1b416f4dbd31982d8",
       "title": "Schneier: prioritise security, use today's models to defend",
       "type": "Excerpt",
@@ -3336,8 +3564,8 @@
       "text": "Narratives spread like viruses. They can go \"viral,\" peak, fade, and sometimes resurface years later in slightly different forms. This epidemiological framing helps explain why certain economic ideas grip public imagination at certain moments.\n\nInteraction of narratives and fundamentals. It's not just the \"facts\" that matter, but how people talk about them. For example, new technology + a compelling story can fuel bubbles.\n\nGreat Depression: Stories about panic, corruption, and inequality amplified the downturn. \"Frugality\" narratives encouraged people to hoard cash, worsening the slump.\n\nStock market bubbles: Stories of overnight riches in the 1920s, dot-com boom, and housing boom made risky behaviour seem rational.\n\nBitcoin: Shiller highlights its rise as a perfect case of narrative contagion — combining techno-optimism, anti-establishment vibes, and future-wealth dreams.\n\nAutomation & jobs: The repeated fear that \"robots will take all the jobs\" resurfaces across centuries (from weaving machines to AI). Each wave influences investment, policy, and labour relations.\n\nRecurrent motifs: \"Rags to riches\" (and back). \"Speculative boom\" vs. \"frugality.\" \"Evil corporations\" or \"visionary entrepreneurs.\" \"Technological salvation\" or \"technological doom.\"\n\nIf we really want to understand how narratives are impacting the 'real world' we need to get better at tracking them, just like we track GDP or inflation. Shiller suggests a kind of \"narrative database\" — studying language in newspapers, speeches, and now social media — to anticipate when certain ideas are spreading and might shape behaviour."
     },
     {
-      "id": "400fa31f4b3a81389b1fd2de2c1f5997",
-      "title": "Shortcuts stop being shortcuts: AI agents and the trotting pony",
+      "id": "42afa31f4b3a81b79fdae09ddccebed4",
+      "title": "Shortcuts stop being shortcuts: about the speed of a trotting pony",
       "type": "Excerpt",
       "year": "2026",
       "publication": null,
@@ -3345,7 +3573,8 @@
       "date": null,
       "tags": [
         "Tech & AI",
-        "Work & craft"
+        "Work & craft",
+        "Cities & London"
       ],
       "text": "Employers who thought they were being smart by getting AI to sift job applications, meanwhile, are reaping what they sowed, as resentful applicants automate their end of things too and spray-gun applications across the board, rather than concentrating on the jobs they really want. Now neither side can separate the wheat from an avalanche of chaff. The risk of paralysis is likely only to increase if the public starts adopting agentic AI in the kind of numbers big tech fondly imagines. Early adopters might well find agents save them time and hassle. But shortcuts stop being shortcuts once everyone else is using them too, and risk turning into bottlenecks instead. Think of cars, which have vastly shortened journey times compared with travelling by horseback, except in cities at rush hour when too many other people are also trying to shorten theirs. By 2018, central London daytime traffic was moving on average at just over 7mph – about the same speed as a trotting pony."
     },
@@ -3389,6 +3618,21 @@
         "Politics & democracy"
       ],
       "text": "Why is Spain doing so well? One key reason is immigration. Recent population flows, particularly but not only from Colombia, Venezuela and other Latin American countries, as well as Morocco, have boosted domestic demand and rejuvenated the workforce. According to the main labour national survey, nearly 90% of new jobs were filled by workers of foreign origin or dual nationality. Unemployment is at its lowest level since 2007.\n\nSpain's growth is driven by a wide range of factors: a booming tourism industry, public investment supported by the EU's pandemic recovery funds, rising services and industrial exports to the European single market and beyond (especially since 2021), the growth of financial and technology businesses, and low energy costs thanks to Spain's expansion of renewables. Some of the labour reforms enacted by the centre-left coalition government have also put more money into low-income consumers' pockets – notably, the steady increase in the minimum wage, which has risen more than 50% since the prime minister, Pedro Sánchez, took office in 2018.\n\nNot all the economic data tells a rosy story. Spain still struggles with low productivity, an overreliance on the public sector and low wages (GDP per capita has not grown as much as GDP), even if it has improved in these measures too. Tourism, while a driving force for the economy, has exacerbated housing shortages and fuelled a backlash against visitors, short-term rental platforms and investment funds pushing locals out of the city centres.\n\nImmigration has added to the pressure on affordable housing, with demand outpacing supply as the population grows.\n\nYet despite these challenges, being a richer country, in cash terms and in diversity, is an enviable position in Europe, especially when Spain is compared to struggling economies like those of Germany and Britain.\n\nBut for now, even if it is not perfect, Spain stands as a model for how migration can energise an economy and a society. Keir Starmer and other leaders of low-growth economies running out of ideas should take note. Ideological rigidity against foreign-born workers isn't just xenophobic, it's economically shortsighted."
+    },
+    {
+      "id": "42afa31f4b3a81fa945cf3396c5ab4cc",
+      "title": "Spitalfields: scruffy and makeshift, but alive",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Cities & London",
+        "Culture & art",
+        "Economics"
+      ],
+      "text": "Take a walk around Spitalfields just east of the deserted streets and empty offices of the City of London this morning and you will get an overwhelming blast of all the qualities that make real cities work. On Sundays, the old vegetable market is full of people moving through the maze of junk shops and candlemakers, Tandoori Huts and wholesale sportswear stalls that spill out on to the streets in every direction. It's scruffy and makeshift, but it's alive, a vivid and intense antidote to the blandness that corporate culture brings in its wake. This is what makes London feel like London, a city that has not been prepackaged and preprogrammed, a city with an individual flavour, where you never know what to expect around the next corner, not a marketing concept rolled out in every mall from Seattle to Warsaw.\n\nIn Spitalfields market, there is, as yet, no All Bar One, no Gap and no Starbucks. And the battle to keep it that way, and to keep it from disappearing under an office block, looks like turning into one of the great set-pieces of British planning, a throwback to the fight to save Covent Garden in the 1970s, and one that could shape the future of cities far beyond London."
     },
     {
       "id": "400fa31f4b3a811faa80fa3c4c2380a0",
@@ -3604,6 +3848,20 @@
       "text": "In economics, the Jevons paradox (sometimes Jevons effect) occurs when technological progress increases the efficiency with which a resource is used (reducing the amount necessary for any one use), but the falling cost of use induces increases in demand enough that resource use is increased, rather than reduced. (Devs / AI)"
     },
     {
+      "id": "42afa31f4b3a8131add2c458c81d8a5f",
+      "title": "The larval stage, or something else?",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Politics & democracy",
+        "History"
+      ],
+      "text": "So which is it? Does Germany now have an unusually aggressive, hardline and popular far-right political party because, duh, it's Germany? Or is this a monster conjured into being by the German establishment's fears, who gave it the greatest political boost they could by distancing themselves from it so fiercely? Is the modern (pseudo-)democratic far-right the larval stage of a full-scale fascist revival? Or is it something … else, for which the past is not a perfect guide? Were the last 80 years unusual because we managed to hold perennial darknesses at bay? Or were they unusual because, for a lifetime, we were so traumatised by fascism that we mistook a particular early-20th-century horror for an eternal threat?\n\nGive it another ten years, and those of us who are still here will have found out."
+    },
+    {
       "id": "3dafa31f4b3a81a5bcc3d4ae4ca21af9",
       "title": "The managers of western hegemony hurtle into the void",
       "type": "Excerpt",
@@ -3662,6 +3920,21 @@
       "text": "Host Conan O'Brien joked about the film's success throughout the night at this particular political moment. \"I guess Americans are excited to see someone finally stand up to a powerful Russian,\" he said to thunderous applause.\n\nA mere handful of comments marks a stark departure from how Hollywood's heavyweights have previously addressed a myriad of crises. Perhaps most notable is that the nominated films themselves hardly avoided politics. Both A Real Pain and The Brutalist involved the Holocaust and immigrants' journeys, and Emilia Pérez centers on the transition of a trans woman. And let's not forget The Apprentice – a film about Trump himself. No Other Land, which shows the destruction of the occupied West Bank's Masafer Yatta community by Israeli soldiers, won the Oscar for best documentary but can't get a distributor in the US, which Mehdi Hasan has noted \"tells you everything about censorship in the US\"."
     },
     {
+      "id": "42afa31f4b3a815db0f4f14d61044483",
+      "title": "The pale blue dot, a mote of dust caught in a sunbeam",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Climate & nature",
+        "History",
+        "Language & ideas"
+      ],
+      "text": "Finally, on Valentine's Day 1990, the cameras turned. The result was one of the most profound images ever captured in space exploration. Sagan called it the \"pale blue dot\", wherein Earth appears as a fraction of a pixel, \"like a mote of dust caught in a sunbeam\".\n\nAt that moment, Voyager 1 began to probe us, forcing us, from a great distance and with great irony, to take a close look at ourselves.\n\n\"From this vantage point,\" Sagan said, \"the Earth might not seem of any particular interest. But for us, it's home … On it everyone you love, everyone you know, everyone you ever heard of, every human being who ever was, lived out their lives.\"\n\nOn this small planet and against all odds, molecules composed themselves into organic matter that over billions of years evolved into complex living organisms. Geologic epochs came and went. Continents moved. Species thrived and perished, with one, only very recently, standing upright and coming to dominate all others.\n\nThat's us: a remarkable biped capable of love, compassion and war; of making music, felling forests, creating literature, burning oil, building probes and exploring space."
+    },
+    {
       "id": "3d8fa31f4b3a8170abbfe4aa5b33e171",
       "title": "The peak of entertainment, and 150 years of wasted learning",
       "type": "Note",
@@ -3705,6 +3978,21 @@
       "text": "\"It certainly has a value in terms of probing what the security operators may do in response but also as a way of disrupting everyday life, disrupting how people see their everyday world, to suddenly see it being threatened by these unknown objects.\"\n\n… \"It has been said that history doesn't repeat itself, but it rhymes – and what we are currently seeing over northern Europe is the rhyming of history,\" he said. \"There is a long history of UFO scares over this region where the culprit was believed to have been either Russia or the former Soviet Union.\""
     },
     {
+      "id": "42afa31f4b3a816cafd6fe928b51f79e",
+      "title": "The rule of the sieve: what omni-surveillance can't catch",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Tech & AI",
+        "Language & ideas",
+        "Politics & democracy"
+      ],
+      "text": "Andersson's argument is at times quite Jamesian: that omni-surveillance can't capture small, subtle elements; that these supposed discards are the important and idiosyncratic aspects of our real lives.\n\nThe danger is that visible, lumpen concepts are mistaken by companies and governments for reality. This is like assuming reality is comprised of potatoes not water, on the basis of the rule of the sieve. \"We are not pixels on a heat map of populations,\" writes Andersson. \"We are not empty vessels.\" Optimism, he concedes, is tough when the omnipresence of omni-surveillance makes it hard to opt out. But we can become more opaque. We can leave smartphones at home, disable Bluetooth, make our uncanny data doppelgängers ghostly and indistinct. Regulation is important, as is a sense of data harvesting as a toxic industry, akin to asbestos or air pollution.\n\nDespite conceptual decomposition and the weird state of the world, Andersson argues, optimism is politically necessary. We can see the world \"not as doomed to disaster… but as thrillingly open\". The future \"does not belong to the strongmen and securocrats, the doom-mongers and data barons. We must reclaim it.\" Here's to what cannot be sieved!"
+    },
+    {
       "id": "3dafa31f4b3a81c4805bc02a4592434a",
       "title": "The sea in fiction: Verne's \"Living Infinite\"",
       "type": "Excerpt",
@@ -3731,6 +4019,21 @@
         "Media"
       ],
       "text": "But the controversy that erupted about the Signal chat after Goldberg revealed his inclusion on Monday almost overshadowed the strategic folly and moral depravity of the strike itself: a reckless escalation in a volatile region that risked provoking Iran, the Houthi's backer and a nuclear state, and which took the lives of 53 human beings, including five children. That the strike seems to have been planned in a way that endangered national security and violated several federal laws should not blind us to the fact that the strike itself was stupid.\n\nBut there is something in the story of the accidentally leaked war secrets group chat that speaks to the essence of the second Trump administration: its cavalier incompetence, its contempt for human life, its fealty to grievance and resentment, indifference to consequence, and jeering, jocular enthusiasm for violence. It shows us something about the Trump administration that we have previously seen only rarely: what they act like when they think they are in private. It's not a pretty sight."
+    },
+    {
+      "id": "42afa31f4b3a816f8537f753d3e69f8a",
+      "title": "The spectacle of someone creating an audio recording",
+      "type": "Excerpt",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Media",
+        "Culture & art",
+        "Language & ideas"
+      ],
+      "text": "The weird truth is that we have stumbled into a public sphere in which our primary visual feast is the spectacle of someone creating an audio recording.\n\n… The 2025 Cambridge Dictionary word of the year was \"parasocial\", a term that describes the one-sided emotional connection that people feel towards public figures. One reason for the rise of parasocial relationships is, of course, social media. But it's also the case that the intimate, relaxed style of podcasting encourages the audience to relate to the hosts more as a friend than as a remote celebrity."
     },
     {
       "id": "3d8fa31f4b3a81c1906df31d6841d5ee",
@@ -3803,6 +4106,21 @@
         "Tech & AI"
       ],
       "text": "Transhumanism is an extension of Enlightenment Liberal Humanism. It seeks to use technology (genetic engineering, AI, cybernetics) to enhance human capabilities (intelligence, lifespan, physical power) while keeping the human ego, rational agency, and mastery over nature at the center.\n\nPosthumanism, conversely, critiques Enlightenment Humanism's hubris. It decenters humanity entirely, acknowledging that humans have always been embedded in complex ecological, technological, and relational networks.\n\nContemporary Context: The New Materialisms and Anthropocene (2000s–Present)\n\nIn contemporary philosophy, posthumanism intersects with several major modern frameworks:\n\nThe Anthropocene: As climate change highlights humanity's destructive impact on the planet, posthumanism critiques the illusion that humans exist outside of or above ecological systems.\n\nNew Materialism & Posthuman Ecologies: Thinkers like Bruno Latour (Actor-Network Theory), Jane Bennett, and Karen Barad argue that non-human matter, plants, animals, and technological artifacts possess agency and actively shape the world alongside humans.\n\nArtificial Intelligence and Bio-technology: Rapid advancements in generative AI, synthetic biology, and brain-computer interfaces have moved posthumanism from abstract philosophy into urgent practical, legal, and ethical debates.\n\nPolitical theorist Jane Bennett expands this line of thought into political and ethical theory, most famously in her book Vibrant Matter: A Political Ecology of Things (2010).\n\nVital Materialism: Bennett challenges the Enlightenment assumption that matter is \"dead,\" passive, or merely raw material for human use. She argues that all matter—from heavy metals and garbage to electricity and omega-3 fatty acids—has a force, vitality, and agency of its own (\"thing-power\").\n\nAssemblages: Bennett argues that events rarely happen because a single human willed them. Instead, outcomes emerge from assemblages—temporary groupings of human and non-human forces. For example, a massive power grid blackout is not just caused by human error or a single broken line; it is an emergent effect produced by a complex assemblage of electrons, aging wires, human operators, regulatory policies, and heatwaves.\n\nPolitical and Ecological Ethics: Bennett believes that if humans recognize the \"vitality\" of non-human matter, we will move away from destructive patterns of consumption and environmental degradation. Seeing matter as active fosters a sense of ecological humility."
+    },
+    {
+      "id": "42afa31f4b3a819da8e3dac6d9c8938e",
+      "title": "Transhumanism, posthumanism and vibrant matter",
+      "type": "Note",
+      "year": "2026",
+      "publication": "Google Gemini",
+      "source": null,
+      "date": null,
+      "tags": [
+        "Language & ideas",
+        "Tech & AI",
+        "Climate & nature"
+      ],
+      "text": "Transhumanism is an extension of Enlightenment Liberal Humanism. It seeks to use technology (genetic engineering, AI, cybernetics) to enhance human capabilities (intelligence, lifespan, physical power) while keeping the human ego, rational agency, and mastery over nature at the center.\n\nPosthumanism, conversely, critiques Enlightenment Humanism's hubris. It decenters humanity entirely, acknowledging that humans have always been embedded in complex ecological, technological, and relational networks.\n\nContemporary context: the new materialisms and Anthropocene (2000s–present)\n\nThe Anthropocene: As climate change highlights humanity's destructive impact on the planet, posthumanism critiques the illusion that humans exist outside of or above ecological systems.\n\nNew materialism & posthuman ecologies: Thinkers like Bruno Latour (Actor-Network Theory), Jane Bennett, and Karen Barad argue that non-human matter, plants, animals, and technological artifacts possess agency and actively shape the world alongside humans.\n\nArtificial intelligence and biotechnology: Rapid advancements in generative AI, synthetic biology, and brain-computer interfaces have moved posthumanism from abstract philosophy into urgent practical, legal, and ethical debates.\n\nPolitical theorist Jane Bennett expands this line of thought into political and ethical theory, most famously in her book Vibrant Matter: A Political Ecology of Things (2010).\n\nVital materialism: Bennett challenges the Enlightenment assumption that matter is \"dead,\" passive, or merely raw material for human use. She argues that all matter — from heavy metals and garbage to electricity and omega-3 fatty acids — has a force, vitality, and agency of its own (\"thing-power\").\n\nAssemblages: Bennett argues that events rarely happen because a single human willed them. Instead, outcomes emerge from assemblages — temporary groupings of human and non-human forces. For example, a massive power grid blackout is not just caused by human error or a single broken line; it is an emergent effect produced by a complex assemblage of electrons, aging wires, human operators, regulatory policies, and heatwaves.\n\nPolitical and ecological ethics: Bennett believes that if humans recognize the \"vitality\" of non-human matter, we will move away from destructive patterns of consumption and environmental degradation. Seeing matter as active fosters a sense of ecological humility."
     },
     {
       "id": "3dcfa31f4b3a8158b53ff3662a461cb1",
@@ -3962,6 +4280,21 @@
       "text": "What the end of this 10+ year period means for startups and the tech industry: more pressure to achieve profitability, less venture capital funding, Big Tech getting bigger, and it's harder for startups to access funding beyond the seed stage, while bootstrapping becomes more common.\n\nWhat the end of 0% rates means for software engineers: tougher for engineers to get a job, harder to negotiate offers, less frequent promotions while performance expectations go up."
     },
     {
+      "id": "42afa31f4b3a8158a5edc006bb24f32d",
+      "title": "What the world's 274 zettabytes are made of",
+      "type": "Note",
+      "year": "2026",
+      "publication": null,
+      "source": null,
+      "date": null,
+      "tags": [
+        "Tech & AI",
+        "Climate & nature",
+        "Economics"
+      ],
+      "text": "What is the world's data made up of?\n\nThe world produces roughly 274 trillion gigabytes (274 zettabytes) of data per year as of 2026.\n\nReplicated and consumed data makes up roughly 90% of all data generated in IDC's June 2026 forecast, driven by streaming, backup and multicloud copying.\n\nVideo streaming\n\nVolume: highest (60–75% of all consumer internet traffic)\n\nData nature: heavy, repetitive replication of existing files\n\nStorage impact: low long-term retention; mostly cached and streamed transiently\n\nCompute and energy cost: moderate per hour, high in aggregate due to constant global playback\n\nInternet of Things (IoT)\n\nVolume: very high (over 90 ZB annually from billions of sensors)\n\nData nature: continuous, lightweight real-time telemetry and sensor pings\n\nStorage impact: moderate; mostly filtered at the edge, keeping only anomalies\n\nCompute and energy cost: very low per device\n\nArtificial intelligence (AI)\n\nVolume: smaller, but fastest-growing (driving a 31% annual enterprise data surge)\n\nData nature: training datasets, vector databases, logs, and synthetic media\n\nStorage impact: high long-term retention; models, RAG libraries, and outputs are saved\n\nCompute and energy cost: extreme; requires dense GPU clusters for training and video generation"
+    },
+    {
       "id": "3dcfa31f4b3a81ca9e5dec828fee8247",
       "title": "When the algorithms washed Pitchfork away",
       "type": "Excerpt",
@@ -3975,19 +4308,6 @@
         "Tech & AI"
       ],
       "text": "\"This decision was made after a careful evaluation of Pitchfork's performance and what we believe is the best path forward for the brand so that our coverage of music can continue to thrive within the company,\" Wintour wrote. For a certain kind of millennial, the news hit like a death in the family.\n\n\"I can't imagine my relationship to music without Pitchfork,\" wrote Jamieson Cox, a former writer for the site (and former Verge colleague), on his blog. \"I can't imagine my relationship to myself without Pitchfork. It was the dominant voice in music criticism when my taste was an untouched ball of clay and it molded me accordingly.\"\n\nOn one level it's impressive that Spotify can perfectly capture my musical taste in a series of data points, and regurgitate it to me in a series of weekly playlists. But as good as it has gotten, I can't remember the last time it pointed me to something I never expected I would like, but ultimately fell totally in love with.\n\nFor that you needed someone who could go beyond the data to tell you the story: of the artist, of the genre, of the music they made. For that you needed criticism.\n\nFor that, in other words, you needed Pitchfork. And while it may have dimmed in its power over the years, it will always loom large in my mind — as a publication that met its moment with actual, discernible taste, and shared its tastes with the world, right up until the moment that the algorithms flattening our culture washed Pitchfork away, too."
-    },
-    {
-      "id": "400fa31f4b3a8120b4cae027d856ae66",
-      "title": "When the seagulls follow the trawler",
-      "type": "Quote",
-      "year": "2026",
-      "publication": null,
-      "source": null,
-      "date": null,
-      "tags": [
-        "Language & ideas"
-      ],
-      "text": "When the seagulls follow the trawler it is because they think sardines will be thrown into the sea."
     },
     {
       "id": "3dafa31f4b3a8149a072e55ef428671b",
