@@ -1,6 +1,6 @@
 ---
 name: update-from-notion
-description: Refresh data/snippets.json from the Notion Clippings database. Use when the user says "update snippets", "pull new clippings", "sync from Notion", or after they've added rows to the Clippings DB.
+description: Refresh data/snippets.json from the Notion Clippings database. Use when the user says "update snippets", "pull new clippings", "sync from Notion", or after they've added rows to the Clippings DB themselves. For "update the quotes" or "get the latest quotes", use import-yearly-page instead: it adds the new rows first, then calls this skill.
 ---
 
 # Update snippets from Notion
