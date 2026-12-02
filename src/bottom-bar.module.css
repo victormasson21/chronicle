@@ -5,6 +5,11 @@
   gap: 12px;
   padding: 14px 0 calc(14px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--rule);
+  position: relative;
+  z-index: 1;
+  background: var(--ground);
+  box-shadow: 0 0 0 100vmax var(--ground);
+  clip-path: inset(0 -100vmax);
 }
 
 .source {

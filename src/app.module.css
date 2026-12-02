@@ -14,6 +14,11 @@
   justify-content: space-between;
   padding: calc(8px + env(safe-area-inset-top)) 0 14px;
   border-bottom: 1px solid var(--rule);
+  position: relative;
+  z-index: 1;
+  background: var(--ground);
+  box-shadow: 0 0 0 100vmax var(--ground);
+  clip-path: inset(0 -100vmax);
 }
 
 .title {
