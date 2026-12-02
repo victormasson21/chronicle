@@ -17,6 +17,7 @@
   --tap-target: 44px;
   --dissolve-span: 0.7;
   --next-snippet-at: 0.4;
+  --back-scale: 0.5;
   font-family: var(--font-serif);
   color: var(--ink);
   background: var(--ground);

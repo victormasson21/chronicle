@@ -14,21 +14,37 @@ const YEAR_OPTIONS = yearOptions(SNIPPETS)
 
 type View = {
   readonly snippet: Snippet | undefined
+  readonly past: readonly Snippet[]
+  readonly returning: boolean
   readonly sequence: number
 }
 
 export function App(): JSX.Element {
   const [year, setYear] = useState(YEAR_OPTIONS[0]?.year)
   const [filterOpen, setFilterOpen] = useState(false)
-  const [view, setView] = useState<View>({ snippet: undefined, sequence: 0 })
+  const [view, setView] = useState<View>({ snippet: undefined, past: [], returning: false, sequence: 0 })
   const [night, toggleNight] = useNightMode()
 
   const showNext = useCallback((): void => {
     const pool = SNIPPETS.filter((candidate) => candidate.year === year)
     void nextSnippet(pool, seenStore, Date.now(), Math.random).then((snippet) =>
-      setView((current) => ({ snippet, sequence: current.sequence + 1 })),
+      setView((current) => ({
+        snippet,
+        past: current.snippet ? [...current.past, current.snippet] : current.past,
+        returning: false,
+        sequence: current.sequence + 1,
+      })),
     )
   }, [year])
+
+  const showPrevious = useCallback((): void => {
+    setView((current) => ({
+      snippet: current.past.at(-1),
+      past: current.past.slice(0, -1),
+      returning: true,
+      sequence: current.sequence + 1,
+    }))
+  }, [])
 
   useEffect(showNext, [showNext])
 
@@ -37,7 +53,7 @@ export function App(): JSX.Element {
     setFilterOpen(false)
   }
 
-  const { snippet, sequence } = view
+  const { snippet, past, returning, sequence } = view
 
   return (
     <div className={styles.app}>
@@ -72,7 +88,13 @@ export function App(): JSX.Element {
         />
       ) : snippet ? (
         <>
-          <Quote key={sequence} snippet={snippet} onExhausted={showNext} />
+          <Quote
+            key={sequence}
+            snippet={snippet}
+            returning={returning}
+            onExhausted={showNext}
+            onBack={past.length > 0 ? showPrevious : undefined}
+          />
           <BottomBar snippet={snippet} />
         </>
       ) : (

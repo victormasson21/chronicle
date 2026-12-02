@@ -19,9 +19,13 @@
 
 @supports (animation-timeline: view()) {
   .dissolve {
-    animation: text-dissolve linear forwards;
+    animation:
+      text-dissolve 1ms linear forwards,
+      text-dissolve 1ms linear reverse;
     animation-timeline: view();
-    animation-range: exit 0% exit calc(100% * var(--dissolve-span));
+    animation-range:
+      exit 0% exit calc(100% * var(--dissolve-span)),
+      entry calc(100% - 100% * var(--dissolve-span) * var(--back-scale)) entry 100%;
   }
 }
 
@@ -42,13 +46,19 @@
   }
 }
 
-.appear {
+.appear,
+.appearBack {
   animation: text-appear 900ms ease-out;
+}
+
+.appearBack {
+  animation-duration: calc(900ms * var(--back-scale));
 }
 
 @media (prefers-reduced-motion: reduce) {
   .dissolve,
-  .appear {
+  .appear,
+  .appearBack {
     animation: none;
   }
 }

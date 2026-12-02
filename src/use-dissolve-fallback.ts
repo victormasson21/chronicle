@@ -12,10 +12,13 @@ export function useDissolveFallback(
     if (SUPPORTS_VIEW_TIMELINE || !scroller || !target) {
       return
     }
-    const span = Number(getComputedStyle(scroller).getPropertyValue("--dissolve-span")) * scroller.clientHeight
+    const tokens = getComputedStyle(scroller)
+    const span = Number(tokens.getPropertyValue("--dissolve-span")) * scroller.clientHeight
+    const backSpan = span * Number(tokens.getPropertyValue("--back-scale"))
     const update = (): void => {
-      const targetBottom = target.offsetTop + target.offsetHeight - scroller.scrollTop
-      const progress = (scroller.clientHeight - targetBottom) / span
+      const targetTop = target.offsetTop - scroller.scrollTop
+      const forwardProgress = (scroller.clientHeight - targetTop - target.offsetHeight) / span
+      const progress = Math.max(forwardProgress, targetTop / backSpan)
       target.style.setProperty("--dissolve-progress", String(Math.min(Math.max(progress, 0), 1)))
     }
     update()
