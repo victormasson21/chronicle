@@ -3,47 +3,98 @@
   flex: 1;
   flex-direction: column;
   justify-content: center;
+  gap: 6px;
 }
 
 .label {
   margin: 0 0 10px;
-  font-size: 13px;
-  font-variant-caps: small-caps;
-  letter-spacing: 0.1em;
-  color: var(--muted);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--meta);
 }
 
 .row {
   display: flex;
   align-items: baseline;
-  gap: 10px;
+  gap: 12px;
   width: 100%;
-  padding: 12px 0;
+  min-height: 56px;
   text-align: left;
 }
 
-.row:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-
 .name {
-  font-size: 24px;
+  font-size: 34px;
+  line-height: 44px;
 }
 
 .leader {
   flex: 1;
   border-bottom: 1px dotted var(--leader);
-  transform: translateY(-5px);
+  transform: translateY(-8px);
 }
 
 .description {
-  font-size: 14px;
+  font-size: 17px;
   font-style: italic;
-  color: var(--muted-2);
+  color: var(--meta);
+}
+
+.unavailable,
+.unavailable .description {
+  color: var(--faint);
 }
 
 .marker {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translateY(-6px);
+}
+
+.nightRow {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0 calc(14px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--hairline);
+}
+
+.nightLabel {
+  font-family: var(--font-label);
   font-size: 12px;
-  color: var(--accent);
+  font-weight: 500;
+  color: var(--meta);
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap-target);
+  height: var(--tap-target);
+}
+
+.track {
+  display: flex;
+  width: 36px;
+  height: 22px;
+  padding: 2px;
+  border-radius: 11px;
+  background: var(--switch-track);
+}
+
+.switch[aria-checked="true"] .track {
+  justify-content: flex-end;
+}
+
+.knob {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--switch-knob);
 }

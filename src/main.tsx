@@ -4,9 +4,10 @@ import { App } from "./app"
 import "@fontsource/newsreader/latin-400.css"
 import "@fontsource/newsreader/latin-500.css"
 import "@fontsource/newsreader/latin-400-italic.css"
-import "@fontsource/source-serif-4/latin-400.css"
-import "@fontsource/source-serif-4/latin-ext-400.css"
-import "@fontsource/old-standard-tt/latin-400.css"
+import "@fontsource/newsreader/latin-ext-400.css"
+import "@fontsource/newsreader/latin-ext-500.css"
+import "@fontsource/inter/latin-500.css"
+import "@fontsource/inter/latin-600.css"
 import "./index.css"
 
 const root = document.getElementById("root")

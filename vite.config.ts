@@ -9,12 +9,12 @@ export default defineConfig({
       registerType: "autoUpdate",
       workbox: { globPatterns: ["**/*.{js,css,html,svg,png,woff2,json}"] },
       manifest: {
-        name: "Chronicles",
-        short_name: "Chronicles",
+        name: "Chronicle",
+        short_name: "Chronicle",
         description: "A random press clipping, one at a time.",
         display: "standalone",
-        theme_color: "#f3efe6",
-        background_color: "#f3efe6",
+        theme_color: "#f3efe8",
+        background_color: "#f3efe8",
         icons: [
           { src: "icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
           { src: "icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },

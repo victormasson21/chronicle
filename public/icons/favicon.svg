@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" rx="40" fill="#f3efe6"/><text x="100" y="250" font-family="'Old Standard TT','Times New Roman',serif" font-size="260" text-anchor="middle" fill="#1b1916">“</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" fill="#111111"/>
+<g fill="#F5F2EA" transform="translate(314 665) scale(1.8)"><circle cx="0" cy="0" r="110"/><path d="M -110 0 C -110 -150 -10 -250 120 -280 L 130 -230 C 40 -200 -10 -130 -20 -100 Z"/><g transform="translate(200 0)"><circle cx="0" cy="0" r="110"/><path d="M -110 0 C -110 -150 -10 -250 120 -280 L 130 -230 C 40 -200 -10 -130 -20 -100 Z"/></g></g>
+</svg>

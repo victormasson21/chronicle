@@ -7,6 +7,7 @@ import { nextSnippet } from "./pick"
 import { Quote } from "./quote"
 import { SNIPPETS, type Snippet } from "./snippet"
 import { localStore } from "./storage"
+import { useNightMode } from "./use-night-mode"
 
 const seenStore = localStore<number>("seen")
 const YEAR_OPTIONS = yearOptions(SNIPPETS)
@@ -20,6 +21,7 @@ export function App(): JSX.Element {
   const [year, setYear] = useState(YEAR_OPTIONS[0]?.year)
   const [filterOpen, setFilterOpen] = useState(false)
   const [view, setView] = useState<View>({ snippet: undefined, sequence: 0 })
+  const [night, toggleNight] = useNightMode()
 
   const showNext = useCallback((): void => {
     const pool = SNIPPETS.filter((candidate) => candidate.year === year)
@@ -40,19 +42,34 @@ export function App(): JSX.Element {
   return (
     <div className={styles.app}>
       <header className={styles.header}>
-        <h1 className={styles.title}>Chronicles</h1>
+        <h1 className={styles.title}>Chronicle</h1>
         <button
           type="button"
           className={styles.filterButton}
           aria-expanded={filterOpen}
+          aria-label={filterOpen ? undefined : `Year filter, ${year}`}
           onClick={() => setFilterOpen((open) => !open)}
         >
-          {filterOpen ? "Close" : "Filter"}
-          <span className={styles.filterSuffix}> · {year}</span>
+          {filterOpen ? (
+            "Close"
+          ) : (
+            <>
+              {year}
+              <svg className={styles.chevron} viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2.5 4.5 6 8l3.5-3.5" />
+              </svg>
+            </>
+          )}
         </button>
       </header>
       {filterOpen ? (
-        <FilterView options={YEAR_OPTIONS} selected={year} onPick={pickYear} />
+        <FilterView
+          options={YEAR_OPTIONS}
+          selected={year}
+          onPick={pickYear}
+          night={night}
+          onToggleNight={toggleNight}
+        />
       ) : snippet ? (
         <>
           <Quote key={sequence} snippet={snippet} onExhausted={showNext} />
