@@ -2,7 +2,6 @@
   display: flex;
   flex: none;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
   padding: 14px 0 calc(14px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--rule);
@@ -42,6 +41,7 @@
   justify-content: center;
   width: var(--tap-target);
   height: var(--tap-target);
+  margin-left: auto;
   cursor: default;
 }
 

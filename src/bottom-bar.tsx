@@ -1,5 +1,6 @@
 import type { JSX } from "react"
 import styles from "./bottom-bar.module.css"
+import { PublicationIcon } from "./publication-icon"
 import { formatDate, type Snippet } from "./snippet"
 
 type Props = {
@@ -10,6 +11,7 @@ export function BottomBar({ snippet }: Props): JSX.Element {
   const { publication, source, date } = snippet
   return (
     <footer className={styles.bar}>
+      {publication && <PublicationIcon key={snippet.id} publication={publication} source={source} />}
       <div className={styles.source}>
         {publication &&
           (source ? (
